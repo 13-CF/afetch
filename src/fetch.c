@@ -429,7 +429,7 @@ void *os()
 			info.col2 = BGREEN "   _  \\____ -  ";
 			info.col3 = BGREEN "  / / ____ \\ \\ ";
 			info.col4 = BGREEN " / / /    \\ \\ \\";
-			info.col5 = BGREEN " | |  " BGRAY BITAL "VOID  " BGREEN "| |";
+			info.col5 = BGREEN " | |  " BGRAY BITAL "VOID  " RESET BGREEN "| |";
 			info.col6 = BGREEN " \\ \\ \\____/ / /";
 			info.col7 = BGREEN "  \\ \\____  /_/ ";
 			info.col8 = BGREEN "   -_____\\\n";
