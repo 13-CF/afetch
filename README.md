@@ -42,6 +42,7 @@ afetch is written in C99, meaning that it should be able to be compiled with alm
 *  OpenBSD
 *  OpenSUSE Leap (slow due to package manager)
 *  OpenSUSE Tumbleweed (slow due to package manager)
+*  OpenWrt
 *  Parabola
 *  Pop!\_OS
 *  postmarketOS
