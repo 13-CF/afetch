@@ -207,6 +207,16 @@ void *os()
 			info.col7 = BCYAN " /   ,.'`.  \\ ";
 			info.col8 = BCYAN "/.,'`     `'.\\\n";
 			info.getPkgCount = "pacman -Qq | wc -l";
+		} else if (strncmp(osname, "CachyOS", 7) == 0) {
+		        info.col1 = BCYAN "";
+			info.col2 = BCYAN "    /\\‾‾‾\\ ";
+			info.col3 = BCYAN "   /  ___/ ";
+			info.col4 = BCYAN "  |  /     ";
+			info.col5 = BCYAN "  |  \\___  ";
+			info.col6 = BCYAN "   \\     \\ ";
+			info.col7 = BCYAN "    \\/___/ ";
+			info.col8 = BCYAN "           ";
+			info.getPkgCount = "pacman -Q | wc -l";
 		} else if (strncmp(osname, "CelOS", 5) == 0) {
 			info.col1 = BMAGENTA "\n";
 			info.col2 = BMAGENTA "     ______     ";
